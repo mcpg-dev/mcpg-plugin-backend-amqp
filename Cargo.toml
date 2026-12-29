@@ -1,6 +1,6 @@
 [package]
 name = "mcpg-plugin-backend-amqp"
-version = "0.1.14"
+version = "0.1.15"
 license = "Apache-2.0"
 edition = "2024"
 description = """
@@ -24,8 +24,8 @@ integration-tests = []
 
 [dependencies]
 mcpg-plugin-protocol = { git = "https://github.com/mcpg-dev/mcpg-plugin-protocol", tag = "v0.1.0-rc.28", version = "=0.1.0-rc.28" }
-mcpg-plugin-sdk      = { git = "https://github.com/mcpg-dev/mcpg-plugin-sdk", tag = "v0.1.0-rc.36", version = "=0.1.0-rc.36", features = ["static-firstparty"] }
-mcpg-plugin-host     = { git = "https://github.com/mcpg-dev/mcpg-plugin-host", tag = "v0.1.0-rc.36", version = "=0.1.0-rc.36" }
+mcpg-plugin-sdk      = { git = "https://github.com/mcpg-dev/mcpg-plugin-sdk", tag = "v0.1.0-rc.38", version = "=0.1.0-rc.38", features = ["static-firstparty"] }
+mcpg-plugin-host     = { git = "https://github.com/mcpg-dev/mcpg-plugin-host", tag = "v0.1.0-rc.38", version = "=0.1.0-rc.38" }
 async-trait    = "0.1"
 base64         = "0.23"
 chrono         = { version = "0.4", features = ["clock"] }
